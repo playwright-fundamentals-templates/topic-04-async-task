@@ -1,0 +1,19 @@
+{
+  "name": "topic-04-async-homework",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "typecheck:optional": "tsc --noEmit -p tsconfig.optional.json",
+    "bugs": "node src/bugs.ts",
+    "test": "node --test tests/bugs.test.ts tests/feed.test.ts",
+    "test:optional": "node --test tests/wait.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.7",
+    "typescript": "7.0.2"
+  }
+}
